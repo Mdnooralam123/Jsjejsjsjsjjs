@@ -3687,12 +3687,13 @@ async def _main_web():
     site = web.TCPSite(runner, "0.0.0.0", int(os.environ.get("PORT", 8080)))
     await site.start()
 
-    print("=" * 60)
-    print("  ⚡ FF Bot Panel — IND region only")
-    print("  🌐 Web UI : http://localhost:8080")
-    print("  📡 Live   : http://localhost:8080/api/live")
-    print("  Press Ctrl+C to stop")
-    print("=" * 60)
+    port = int(os.environ.get("PORT", 8080))
+print("=" * 60)
+print("  ⚡ FF Bot Panel — IND region only")
+print(f"  🌐 Web UI : http://localhost:{port}")
+print("  📡 Live   : /api/live")
+print("  Press Ctrl+C to stop")
+print("=" * 60)
 
     try:
         await asyncio.Event().wait()
