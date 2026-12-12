@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+udp_logs.txt
+accs.txt
+clan_tracker.json
+.git/
+.env
+venv/
+.venv/
