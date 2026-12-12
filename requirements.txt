@@ -1,17 +1,6 @@
-# ── Web server + async HTTP (web panel, async guest token, clan join) ───────
 aiohttp>=3.9.5,<4.0.0
-
-# ── Sync HTTP (Garena OAuth, ver.php, Play Store scrape) ────────────────────
 requests>=2.31.0,<3.0.0
-
-# ── AES-128-CBC (Guest token, MajorLogin, UDP TEA-CBC, JoinClan) ────────────
 pycryptodome>=3.20.0,<4.0.0
-
-# ── Protobuf runtime (MajorloginReqBuild_pb2 / PorTs_pb2 / MajorloginResp_pb2)
-protobuf>=4.25.0,<6.0.0
-
-# ── Squad TCP frame decoder (_decode_frame_payload) ─────────────────────────
+protobuf==3.20.3
 protobuf-decoder>=0.1.0
-
-# ── SSL warning suppression (auto-installed by requests, pin for Render) ────
 urllib3>=2.0.0,<3.0.0
